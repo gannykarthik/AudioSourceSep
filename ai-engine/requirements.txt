@@ -1,0 +1,6 @@
+torch
+asteroid
+fastapi
+uvicorn
+numpy
+soundfile

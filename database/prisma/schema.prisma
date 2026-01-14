@@ -1,0 +1,5 @@
+model Job {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  status    String
+}
